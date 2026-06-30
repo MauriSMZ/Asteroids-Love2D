@@ -8,7 +8,6 @@ Proyecto de un clásico juego de nave espacial estilo Asteroids desarrollado en 
 Flechas ↑ / W → Acelerar hacia adelante      
 Flechas ← → / A D → Rotar la nave (izquierda/derecha)     
 Espacio → Disparar      
-Esc → Salir del juego (si está implementado)  
 
 ### Instrucciones:  
 
